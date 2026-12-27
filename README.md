@@ -118,4 +118,4 @@ Enable CGB mode for the colour palette; DMG mode shows the 4-shade version.
   (MIT). The title logo and the copper/silver/gold/platinum medals were
   converted from that repository's assets into Game Boy tiles.
 - Original Flappy Bird concept and assets: Dong Nguyen / .GEARS.
-- Base project: `HelloGameboy` by kapsikkum.
+- Started in 2022 as the `HelloGameboy` learning project by kapsikkum.
