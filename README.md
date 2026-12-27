@@ -1,8 +1,8 @@
 # Flappy Bird for Game Boy
 
 A playable Flappy Bird for the original Game Boy (DMG) and Game Boy Color (CGB),
-built from the `HelloGameboy` GBDK project and modelled on the open-source
-Swift/SpriteKit recreation by Brandon Plank and ThatcherDev:
+built in C with GBDK-2020 and modelled on the open-source Swift/SpriteKit
+recreation by Brandon Plank and ThatcherDev:
 <https://github.com/brandonplank/flappybird>
 
 The ROM is `main.gb` (32 KB, MBC1 + 8 KB battery SRAM, CGB + DMG compatible).
