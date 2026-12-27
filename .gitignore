@@ -1,0 +1,17 @@
+# Build intermediates
+*.map
+*.noi
+*.lst
+*.sym
+*.cdb
+*.ihx
+*.rel
+*.o
+
+# Emulator runtime files and saves
+*.ram
+*.sav
+*.state
+
+# Local legacy prototype files
+/legacy/
